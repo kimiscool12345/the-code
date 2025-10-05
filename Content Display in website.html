@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Content Display</title>
+    <style>
+        /* Reset some default styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f1724, #1e293b);
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            min-height: 100vh;
+            padding: 20px;
+            scroll-behavior: smooth;
+        }
+
+        /* Main span for big title */
+        .border.trans {
+            display: inline-block;
+            padding: 10px 20px;
+            border: 3px solid #00f0ff;
+            border-radius: 10px;
+            background: rgba(0, 0, 0, 0.3);
+            color: #00f0ff;
+            text-transform: uppercase;
+            font-weight: bold;
+            letter-spacing: 2px;
+            animation: glow 1.5s ease-in-out infinite alternate;
+            transition: all 0.3s ease;
+        }
+
+        @keyframes glow {
+            0% {
+                box-shadow: 0 0 5px #00f0ff, 0 0 10px #00f0ff, 0 0 20px #00f0ff;
+            }
+
+            100% {
+                box-shadow: 0 0 20px #00f0ff, 0 0 40px #00f0ff, 0 0 60px #00f0ff;
+            }
+        }
+
+        section {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            margin: 30px 0;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 800px;
+            text-align: center;
+            transition: transform 0.3s ease, background 0.3s ease;
+        }
+
+        section:hover {
+            transform: scale(1.05);
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        section h2 {
+            font-size: 32px;
+            color: #00f0ff;
+            margin-bottom: 15px;
+            text-shadow: 0 0 10px #00f0ff;
+        }
+
+        section p {
+            font-size: 18px;
+            color: #cbd5e1;
+            line-height: 1.6;
+        }
+
+        .pimg {
+            margin: 40px 0;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .pimg:hover {
+            transform: scale(1.1);
+        }
+
+        .pimg h3 {
+            font-size: 28px;
+            color: #ff0055;
+            margin-bottom: 15px;
+            text-shadow: 0 0 8px #ff0055;
+        }
+
+        .pimg img {
+            border-radius: 15px;
+            border: 3px solid #ff0055;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .pimg img:hover {
+            transform: rotate(5deg) scale(1.05);
+            box-shadow: 0 0 20px #ff0055, 0 0 40px #ff0055;
+        }
+    </style>
+</head>
+
+<body>
+    <span class="border trans">Main Content</span><br>
+    <section>
+        <h2> a pen</h2>
+        <p> This pen can be used to write notes, draw, and more. Did you know you can also earn 5-star ratings and
+        badges with your computer and so you can so do it pls?</p>
+    </section>
+    <div class="pimg">
+        <h3>Epic Image</h3>
+        <p>
+            <img src="Pictures/download (8).png" width="200px" alt="power">
+        </p>
+    </div>
+</body>
+
+</html>
